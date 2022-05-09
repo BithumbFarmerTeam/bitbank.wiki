@@ -15,3 +15,6 @@
 
 ### MSA 패키지 구조 정의
 [notion](https://cobalt-fruit-73e.notion.site/MSA-228d17c207634419b57f6e52e61715c8)
+
+### 각 기능 별 요구사항 분석
+[notion](https://cobalt-fruit-73e.notion.site/36af3fd2dff841c0a3be188b62882591)
