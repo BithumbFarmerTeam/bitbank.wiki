@@ -2,16 +2,20 @@
 
 ## 모든 문서 저장소 [notion](https://cobalt-fruit-73e.notion.site/bitbank-08844633750344f8b83aaba71ca8a37c)
 
-### 기획 - 서비스 설계 [notion](https://cobalt-fruit-73e.notion.site/c67f94f5e71b4e89b8f425b638ddc748)
+### 팀장, 팀원, 팀명, 프로젝트명 소개 [notion](https://powerstar13.notion.site/8f49bf2ce2ca48a5b505b1cfbb8f194d)
 
-### 와이어프레임 및 User Flow [figma](https://www.figma.com/file/iX2D6GN5mY60td2Ay66RJy/bitbank?node-id=0%3A1)
+### 뭘 만들까? 프로젝트 아이디에이션 [notion](https://powerstar13.notion.site/c95fb10dd5d447d08a812b5dd131e93f)
 
-### 각 기능 별 요구사항 분석 [notion](https://cobalt-fruit-73e.notion.site/36af3fd2dff841c0a3be188b62882591)
+### 기획 - 서비스 설계 [notion](https://powerstar13.notion.site/577b6c0890be4d6baa57b45b0bd87560)
 
-### ERD [erdcloud](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fed247841-f5ea-4375-a7e1-c15ea545c638%2Fbitbank.png?id=8461a64f-efac-418b-b80d-ac0596a3b3be&table=block&spaceId=eca7362a-65e7-4c6d-800c-44c62ba4e707&width=2000&userId=9070b490-199b-43b6-ab19-31c9b809aa49&cache=v2)
+### 와이어프레임 및 User Flow [figma](https://powerstar13.notion.site/User-Flow-ddf659bd05dc4528819849130f6845cf)
+
+### 각 기능 별 요구사항 분석 [notion](https://powerstar13.notion.site/b64d65a565c34f78b64b8c535a0a41ad)
+
+### ERD [erdcloud](https://powerstar13.notion.site/ERD-941309a380494700bdd8893e3ee708f0)
 
 ### API 문서 [notion](https://cobalt-fruit-73e.notion.site/API-e5d37d1ca0b44cc8a4f62d07eb239f23)
 
 ### 시스템 아키텍처 [draw](https://drive.google.com/file/d/1dp_7vWeRMltT7JGYO_alCsrSG7Nv10dH/view?usp=sharing)
 
-### MSA 패키지 구조 정의 [notion](https://cobalt-fruit-73e.notion.site/MSA-228d17c207634419b57f6e52e61715c8)
+### MSA 패키지 구조 정의 [notion](https://powerstar13.notion.site/MSA-2a16048b87004f7283c7ac6fb5531eb2)
