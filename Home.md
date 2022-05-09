@@ -1,4 +1,8 @@
-# 모든 문서 저장소 [notion](https://cobalt-fruit-73e.notion.site/bitbank-08844633750344f8b83aaba71ca8a37c)
+# bitbank의 모든 자료는 여기서 확인하실 수 있습니다.
+
+## 모든 문서 저장소 [notion](https://cobalt-fruit-73e.notion.site/bitbank-08844633750344f8b83aaba71ca8a37c)
+
+### 기획 - 서비스 설계 [notion](https://cobalt-fruit-73e.notion.site/c67f94f5e71b4e89b8f425b638ddc748)
 
 ### 와이어프레임 및 User Flow [figma](https://www.figma.com/file/iX2D6GN5mY60td2Ay66RJy/bitbank?node-id=0%3A1)
 
